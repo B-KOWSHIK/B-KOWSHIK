@@ -7,7 +7,7 @@
 
 ## 🚀 About Me
 - 🌱 Currently exploring **Deep Learning & AI-powered applications**
-- 💻 Experienced in **Python, Django, Flask, SQL, JavaScript, and Machine Learning**
+- 💻 Experienced in **Python, SQL and Machine Learning**
 - 📊 Love working with **Data Science, YOLOv8, and AI-driven automation**
 - 🎯 Goal: To leverage AI/ML to create solutions that enhance productivity and safety
 
